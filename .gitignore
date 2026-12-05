@@ -1,0 +1,5 @@
+.claude/
+*.jpeg
+*.mp4
+!assets/**/*.jpeg
+!assets/**/*.mp4
