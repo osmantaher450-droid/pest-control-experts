@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://osmantaher450-droid.github.io/pest-control-experts/sitemap.xml

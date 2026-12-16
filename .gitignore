@@ -3,3 +3,4 @@
 *.mp4
 !assets/**/*.jpeg
 !assets/**/*.mp4
+*.pdf

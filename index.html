@@ -8,7 +8,10 @@
   <meta name="theme-color" content="#1D1D1F">
   <meta property="og:title" content="خبراء مكافحة الآفات | Pest Control Experts">
   <meta property="og:description" content="مكافحة ووقاية من جميع الآفات — خبرة تمتد لأكثر من 20 عامًا.">
-  <meta property="og:image" content="assets/img/work-1.jpeg">
+  <meta property="og:image" content="https://osmantaher450-droid.github.io/pest-control-experts/assets/img/work-1.jpeg">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ar_SA">
+  <link rel="canonical" href="https://osmantaher450-droid.github.io/pest-control-experts/">
   <link rel="icon" href="assets/img/logo.jpeg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -32,9 +35,9 @@
         <a href="#services">الخدمات</a>
         <a href="#packages">الباقات</a>
         <a href="#contracts">العقود</a>
+        <a href="#consult">استشارة مجانية</a>
         <a href="#work">أعمالنا</a>
         <a href="#about">من نحن</a>
-        <a href="#faq">الأسئلة</a>
       </nav>
 
       <a class="btn btn--wa btn--sm header__cta" data-wa="السلام عليكم، أبغى استفسر عن خدماتكم" href="#">
@@ -52,9 +55,15 @@
 
     <!-- ============ Hero ============ -->
     <section class="hero">
+      <div class="hero__bg" aria-hidden="true">
+        <div class="hero__glow"></div>
+        <img class="hero__emblem" src="assets/img/logo.jpeg" alt="">
+        <div class="hero__grain"></div>
+      </div>
       <div class="container hero__grid">
         <div class="hero__copy">
-          <p class="eyebrow reveal"><span class="dot"></span> خبرة ميدانية تمتد لأكثر من 20 عامًا</p>
+          <img class="hero__logo reveal" src="assets/img/logo.jpeg" alt="شعار خبراء مكافحة الآفات" width="96" height="96">
+          <p class="eyebrow reveal" style="--d:.1s"><span class="dot"></span> خبرة ميدانية تمتد لأكثر من 20 عامًا</p>
           <h1 class="hero__title">
             <span class="line"><span>بيتك ومنشأتك</span></span>
             <span class="line"><span>في أيدٍ <em class="mark">خبيرة</em>.</span></span>
@@ -67,8 +76,8 @@
               <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>
               <span>احجز الآن</span>
             </a>
-            <a class="btn btn--ghost" href="#packages">
-              <span>شاهد الباقات</span>
+            <a class="btn btn--ghost-light" href="#consult">
+              <span>استشارة مجانية</span>
               <svg class="ico ico--arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg>
             </a>
           </div>
@@ -80,6 +89,7 @@
           </dl>
         </div>
       </div>
+      <a class="hero__scroll" href="#services" aria-label="انزل إلى الخدمات"><span></span></a>
     </section>
 
     <!-- ============ Marquee ============ -->
@@ -119,7 +129,7 @@
           <li class="service reveal">
             <span class="service__num">03</span>
             <div class="service__body">
-              <h3>مكافحة البق وبق الفراش</h3>
+              <h3>مكافحة بق الفراش</h3>
               <p>معالجة الغرف والمفروشات والفواصل الخفية حتى التخلص منه نهائيًا.</p>
             </div>
             <div class="service__tags"><span>غرف النوم</span><span>المفروشات</span></div>
@@ -169,12 +179,12 @@
               <h3>الباقة الأساسية</h3>
               <p>للعناية بأهم نقاط المنزل</p>
             </header>
-            <p class="plan__price"><span class="num">600</span><span class="cur">ريال</span></p>
+            <p class="plan__price"><span class="from">تبدأ الأسعار من</span><span class="num">500</span><span class="cur">ريال</span></p>
             <ul class="plan__list">
               <li>رش المطبخ والدواليب</li>
               <li>رش مخارج المياه والصفايات</li>
             </ul>
-            <a class="btn btn--light btn--block" data-wa="السلام عليكم، أبغى أحجز الباقة الأساسية (600 ريال)" href="#">احجز الباقة الأساسية</a>
+            <a class="btn btn--light btn--block" data-wa="السلام عليكم، أبغى أحجز الباقة الأساسية" href="#">احجز الباقة الأساسية</a>
           </article>
 
           <article class="plan plan--featured reveal" style="--d:.1s">
@@ -183,7 +193,7 @@
               <h3>الباقة الشاملة</h3>
               <p>حماية كاملة للمنزل من الداخل</p>
             </header>
-            <p class="plan__price"><span class="num">800</span><span class="cur">ريال</span></p>
+            <p class="plan__price"><span class="from">تبدأ الأسعار من</span><span class="num">700</span><span class="cur">ريال</span></p>
             <ul class="plan__list">
               <li>رش مخارج المياه والصفايات</li>
               <li>رش الحواف داخل المنزل والمداخل</li>
@@ -191,7 +201,7 @@
               <li>رش المطبخ والدواليب</li>
               <li>معجون بتركيبة خاصة بنا لمفصلات دواليب المطبخ والأركان — للحماية من الصراصير</li>
             </ul>
-            <a class="btn btn--wa btn--block" data-wa="السلام عليكم، أبغى أحجز الباقة الشاملة (800 ريال)" href="#">
+            <a class="btn btn--wa btn--block" data-wa="السلام عليكم، أبغى أحجز الباقة الشاملة" href="#">
               <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>
               <span>احجز الباقة الشاملة</span>
             </a>
@@ -204,7 +214,7 @@
             </header>
             <ul class="extras">
               <li><span>مكافحة النمل الأبيض</span><svg class="ico" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></li>
-              <li><span>مكافحة البق</span><svg class="ico" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></li>
+              <li><span>مكافحة بق الفراش</span><svg class="ico" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></li>
               <li><span>مكافحة خاصة للصراصير المستعصية</span><svg class="ico" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></li>
             </ul>
             <p class="plan__note">السعر حسب المعاينة ومساحة المكان.</p>
@@ -278,6 +288,44 @@
       </div>
     </section>
 
+    <!-- ============ Free consultation ============ -->
+    <section class="consult" id="consult">
+      <div class="container">
+        <div class="consult__card reveal">
+          <div>
+            <span class="consult__badge">مجانًا</span>
+            <h2 class="consult__title">استشارة مجانية<br>في كل ما يخص الآفات.</h2>
+            <p class="consult__text">
+              عندك سؤال عن حشرة ظهرت في بيتك، أو تبغى تعرف الحل المناسب لمنشأتك قبل ما تقرر؟
+              نقدّم الاستشارة مجانًا وبدون أي التزام، تحت إشراف خبير قضى أكثر من 20 سنة في مجال مكافحة الآفات.
+            </p>
+            <ul class="consult__list">
+              <li>تحديد نوع الآفة</li>
+              <li>نصائح الوقاية</li>
+              <li>اختيار الباقة المناسبة</li>
+              <li>استشارات المنشآت والعقود</li>
+            </ul>
+            <a class="btn btn--wa btn--lg" data-wa="السلام عليكم، أبغى استشارة مجانية بخصوص" href="#">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>
+              <span>اطلب استشارتك المجانية</span>
+            </a>
+          </div>
+
+          <aside class="expert" aria-label="المشرف على الاستشارات">
+            <div class="expert__top">
+              <span class="expert__avatar" aria-hidden="true">م</span>
+              <div>
+                <p class="expert__role">بإشراف</p>
+                <p class="expert__name">الأستاذ محمد حسان</p>
+                <p class="expert__nick">أبو رائد</p>
+              </div>
+            </div>
+            <p class="expert__years"><strong>+20</strong><span>سنة خبرة في مجال مكافحة الآفات</span></p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
     <!-- ============ Work ============ -->
     <section class="section section--soft" id="work">
       <div class="container">
@@ -319,7 +367,7 @@
         </div>
         <div class="about__copy">
           <p class="kicker reveal">من نحن</p>
-          <h2 class="section__title reveal">اسم جديد.<br>خبرة عمرها عشرون عامًا.</h2>
+          <h2 class="section__title reveal">اسم جديد.<br>خبرة عمرها أكثر من عشرين عامًا.</h2>
           <p class="reveal">
             تأسست <strong>خبراء مكافحة الآفات</strong> عام 2026، لكنها لم تبدأ من الصفر. نحن امتداد مستقل لشركة عملت في السوق أكثر من عشرين عامًا —
             حملنا منها الفريق، والخبرة الميدانية، والمعرفة الدقيقة بطبيعة الآفات في بيئتنا، وانطلقنا بهوية جديدة ومعايير أعلى.
@@ -442,6 +490,10 @@
           <details class="reveal">
             <summary>متى أحتاج معالجة التربة قبل البناء؟</summary>
             <p>قبل صب الأساسات، لحماية المبنى من النمل الأبيض من البداية بدل معالجته بعد ظهور الضرر.</p>
+          </details>
+          <details class="reveal">
+            <summary>هل الاستشارة مجانية فعلًا؟</summary>
+            <p>نعم، الاستشارة مجانية وبدون أي التزام، وتتم بإشراف الأستاذ محمد حسان (أبو رائد) صاحب الخبرة لأكثر من 20 سنة في مجال مكافحة الآفات.</p>
           </details>
           <details class="reveal">
             <summary>كيف أحجز؟</summary>
